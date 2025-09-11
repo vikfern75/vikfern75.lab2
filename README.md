@@ -1,11 +1,10 @@
-# vikfern75.lab2
-lab 2
 # vikfern75_github.io-lab1
 lab 2
 Html<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
+    <title>internet technologiesand web design</title>
 </head>
 <body>
     <header>
@@ -30,4 +29,3 @@ Html<!DOCTYPE html>
     </footer>
 </body>
 </html>
-
